@@ -327,35 +327,35 @@ const photos = ref([
         id: 46,
         type: 'image',
         url: new URL('../assets/images/trad_25.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art'],
+        categories: ['Traditional Art', 'Pencil Art', 'Fruits'],
         title: 'Cherries (sketch)'
     },
     {
         id: 47,
         type: 'image',
         url: new URL('../assets/images/trad_26.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art'],
+        categories: ['Traditional Art', 'Pencil Art', 'Fruits'],
         title: 'Cherries'
     },
     {
         id: 48,
         type: 'image',
         url: new URL('../assets/images/trad_26.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art'],
+        categories: ['Traditional Art', 'Pencil Art', 'Fruits'],
         title: 'Cherries'
     },
     {
         id: 49,
         type: 'image',
         url: new URL('../assets/images/trad_27.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art'],
+        categories: ['Traditional Art', 'Pencil Art', 'Fruits'],
         title: 'Basket of Fruits'
     },
     {
         id: 50,
         type: 'image',
         url: new URL('../assets/images/trad_28.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art'],
+        categories: ['Traditional Art', 'Pencil Art', 'Fruits'],
         title: 'Basket of Fruits'
     },
     {
@@ -364,7 +364,266 @@ const photos = ref([
         url: new URL('../assets/images/amulet_of_avalor.webp', import.meta.url).href,
         categories: ['Digital Art', 'Jewelry', 'Fan Art'],
         title: 'Amulet of Avalor'
-    }
+    },
+    {
+        id: 52,
+        type: 'image',
+        url: new URL('../assets/images/sculpture_1_digital.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Woman'],
+        title: 'Sculpture'
+    },
+    {
+        id: 53,
+        type: 'image',
+        url: new URL('../assets/images/The_guardians_portal.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Woman', 'Flowers', 'Waters', 'Fantasy'],
+        title: "The Guardian's Portal"
+    },
+    {
+        id: 54,
+        type: 'image',
+        url: new URL('../assets/images/The_guardians_portal_cropped_1.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Woman', 'Flowers', 'Waters', 'Fantasy'],
+        title: "The Guardian's Portal cropped"
+    },
+    {
+        id: 55,
+        type: 'image',
+        url: new URL('../assets/images/The_guardians_portal_cropped_2.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Woman', 'Flowers', 'Waters', 'Fantasy'],
+        title: "The Guardian's Portal cropped"
+    },
+    {
+        id: 55,
+        type: 'image',
+        url: new URL('../assets/images/The_guardians_portal_cropped_3.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Woman', 'Flowers', 'Waters', 'Fantasy'],
+        title: "The Guardian's Portal cropped"
+    },
+    {
+        id: 56,
+        type: 'image',
+        url: new URL('../assets/images/The_guardians_portal_cropped_4.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Woman', 'Flowers', 'Waters', 'Fantasy'],
+        title: "The Guardian's Portal cropped"
+    },
+    {
+        id: 57,
+        type: 'image',
+        url: new URL('../assets/images/trad_32.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Objects', 'Still Life'],
+        title: "Lamp"
+    },
+    {
+        id: 58,
+        type: 'image',
+        url: new URL('../assets/images/trad_34.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Objects', 'Still Life'],
+        title: "Pawn and Lamp"
+    },
+    {
+        id: 59,
+        type: 'image',
+        url: new URL('../assets/images/trad_35.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Objects', 'Still Life'],
+        title: "Shapes"
+    },
+    {
+        id: 60,
+        type: 'image',
+        url: new URL('../assets/images/trad_43.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman', 'Face'],
+        title: "Lady"
+    },
+    {
+        id: 61,
+        type: 'image',
+        url: new URL('../assets/images/trad_44.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman', 'Face'],
+        title: "Lady"
+    },
+    {
+        id: 62,
+        type: 'image',
+        url: new URL('../assets/images/trad_45.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman', 'Man', 'People', 'Face'],
+        title: "A lady and a man"
+    },
+    {
+        id: 63,
+        type: 'image',
+        url: new URL('../assets/images/trad_46.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Man', 'Face'],
+        title: "Side profile of a man"
+    },
+    {
+        id: 64,
+        type: 'image',
+        url: new URL('../assets/images/trad_49.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman', 'Objects', 'People'],
+        title: "Hooded figure, lady, bag and flower"
+    },
+    {
+        id: 65,
+        type: 'image',
+        url: new URL('../assets/images/trad_50.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman'],
+        title: "Hooded figure"
+    },
+    {
+        id: 66,
+        type: 'image',
+        url: new URL('../assets/images/trad_51.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman'],
+        title: "Lady with Camera"
+    },
+    {
+        id: 67,
+        type: 'image',
+        url: new URL('../assets/images/trad_52.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman'],
+        title: "Lady with Camera's dress"
+    },
+    {
+        id: 68,
+        type: 'image',
+        url: new URL('../assets/images/trad_53.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Objects'],
+        title: "Bag"
+    },
+    {
+        id: 69,
+        type: 'image',
+        url: new URL('../assets/images/trad_54.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Objects'],
+        title: "Bag and Dress"
+    },
+    {
+        id: 70,
+        type: 'image',
+        url: new URL('../assets/images/trad_55.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman', 'People'],
+        title: "Hooded figure and lady with camera (cropped)"
+    },
+    {
+        id: 71,
+        type: 'image',
+        url: new URL('../assets/images/trad_57.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman', 'Face'],
+        title: "Lady"
+    },
+    {
+        id: 72,
+        type: 'image',
+        url: new URL('../assets/images/trad_58.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'People', 'Woman', 'Man', 'Face'],
+        title: "Collection"
+    },
+    {
+        id: 73,
+        type: 'image',
+        url: new URL('../assets/images/trad_59.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Face'],
+        title: "Nose"
+    },
+    {
+        id: 74,
+        type: 'image',
+        url: new URL('../assets/images/trad_60.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Man', 'Face'],
+        title: "Man"
+    },
+    {
+        id: 75,
+        type: 'image',
+        url: new URL('../assets/images/trad_61.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Face', 'Woman'],
+        title: "Woman"
+    },
+    {
+        id: 76,
+        type: 'image',
+        url: new URL('../assets/images/trad_62.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman', 'Face'],
+        title: "Woman"
+    },
+    {
+        id: 77,
+        type: 'image',
+        url: new URL('../assets/images/trad_63.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman', 'Face'],
+        title: "Woman"
+    },
+    {
+        id: 78,
+        type: 'image',
+        url: new URL('../assets/images/trad_64.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Man', 'Face'],
+        title: "Man"
+    },
+    {
+        id: 79,
+        type: 'image',
+        url: new URL('../assets/images/trad_65.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Woman', 'Face'],
+        title: "Woman"
+    },
+    {
+        id: 80,
+        type: 'image',
+        url: new URL('../assets/images/trad_66.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Scenery', 'Mountains', 'Waters'],
+        title: "Scenery (Mountains & Water)"
+    },
+    {
+        id: 81,
+        type: 'image',
+        url: new URL('../assets/images/trad_68.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Scenery', 'Mountains', 'Waters'],
+        title: "Scenery (Mountains & Water) - cropped"
+    },
+    {
+        id: 82,
+        type: 'image',
+        url: new URL('../assets/images/trad_69.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Scenery', 'Mountains', 'Waters'],
+        title: "Scenery (Mountains & Water) - cropped"
+    },
+    {
+        id: 83,
+        type: 'image',
+        url: new URL('../assets/images/trad_70.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Scenery', 'Mountains', 'Waters'],
+        title: "Scenery (Mountains & Water) - cropped"
+    },
+    {
+        id: 84,
+        type: 'image',
+        url: new URL('../assets/images/trad_72.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Moon'],
+        title: "The Moon"
+    },
+    {
+        id: 85,
+        type: 'image',
+        url: new URL('../assets/images/trad_80.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Still Life', 'Fruits'],
+        title: "Still life (Jar & Fruits)"
+    },
+    {
+        id: 86,
+        type: 'image',
+        url: new URL('../assets/images/trad_81.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Still Life', 'Fruits'],
+        title: "Still life (Jar & Fruits) - cropped"
+    },
+    {
+        id: 87,
+        type: 'image',
+        url: new URL('../assets/images/trad_85.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Pencil Art', 'Sketch'],
+        title: "Sketches"
+    },
 ]);
 
 // Track randomized display order

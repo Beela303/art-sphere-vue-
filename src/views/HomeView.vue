@@ -32,7 +32,7 @@
             <p class="text-mask">Digital & Traditional
                 <br /> Artist
             </p>
-            <p>I'm Nabila Abubakar</p>
+            <p>I'm Nabila Abubakar (Queen Beela)</p>
             <p>and I specialize in semi-realistic traditional and digital Art.</p>
             <br />
             <p>Personal Website:

@@ -99,13 +99,13 @@ const photos = ref([
         categories: ['Digital Art', 'Forest', 'Nature', 'Women'],
         title: 'Archer in the forest'
     },
-    {
+    /*{
         id: 14,
         type: 'image',
         url: new URL('../assets/images/into_the_illusion_of_the_mirror.webp', import.meta.url).href,
         categories: ['Digital Art', 'Fantasy', 'Women', 'Light'],
         title: 'Into the illusion of the mirror'
-    },
+    },*/
     {
         id: 15,
         type: 'image',
@@ -117,7 +117,7 @@ const photos = ref([
         id: 16,
         type: 'image',
         url: new URL('../assets/images/calm_ambience.webp', import.meta.url).href,
-        categories: ['Digital Art', 'Still Life'],
+        categories: ['Digital Art', 'Still Life', 'Objects'],
         title: 'Calm ambience'
     },
     {

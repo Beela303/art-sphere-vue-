@@ -33,42 +33,42 @@ const photos = ref([
         id: 4,
         type: 'image',
         url: new URL('../assets/images/fashionista_in_a_museum_pink_frame_black_bg.webp', import.meta.url).href,
-        categories: ['Digital Art', 'Portrait', 'Multiple Versions', 'Women'],
+        categories: ['Digital Art', 'Portrait', 'Multiple Versions', 'Women', 'Face'],
         title: 'Fashionista in a museum (Pink frame, Black BG)'
     },
     {
         id: 5,
         type: 'image',
         url: new URL('../assets/images/fashionista_in_a_museum_pink_frame_white_bg.webp', import.meta.url).href,
-        categories: ['Digital Art', 'Portrait', 'Multiple Versions'],
+        categories: ['Digital Art', 'Portrait', 'Multiple Versions', 'Women', 'Face'],
         title: 'Fashionista in a museum (Pink frame, White BG)'
     },
     {
         id: 6,
         type: 'image',
         url: new URL('../assets/images/fashionista_in_a_museum_blue_frame_black_bg.webp', import.meta.url).href,
-        categories: ['Digital Art', 'Portrait', 'Multiple Versions', 'Women'],
+        categories: ['Digital Art', 'Portrait', 'Multiple Versions', 'Women', 'Face'],
         title: 'Fashionista in a museum (Blue frame, Black BG)'
     },
     {
         id: 7,
         type: 'image',
         url: new URL('../assets/images/fashionista_in_a_museum_blue_frame_white_bg.webp', import.meta.url).href,
-        categories: ['Digital Art', 'Portrait', 'Multiple Versions', 'Women'],
+        categories: ['Digital Art', 'Portrait', 'Multiple Versions', 'Women', 'Face'],
         title: 'Fashionista in a museum (Blue frame, White BG)'
     },
     {
         id: 8,
         type: 'image',
         url: new URL('../assets/images/fashionista_in_a_museum_white_bg.webp', import.meta.url).href,
-        categories: ['Digital Art', 'Portrait', 'Multiple Versions', 'Women'],
+        categories: ['Digital Art', 'Portrait', 'Multiple Versions', 'Women', 'Face'],
         title: 'Fashionista in a museum (White BG)'
     },
     {
         id: 9,
         type: 'image',
         url: new URL('../assets/images/brown_aesthetic.webp', import.meta.url).href,
-        categories: ['Digital Art', 'Portrait', 'Women'],
+        categories: ['Digital Art', 'Portrait', 'Women', 'Face'],
         title: 'Brown Aesthetic'
     },
     /*{
@@ -306,21 +306,21 @@ const photos = ref([
         id: 43,
         type: 'image',
         url: new URL('../assets/images/trad_22.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art', 'Men'],
+        categories: ['Traditional Art', 'Pencil Art', 'Men', 'Face'],
         title: 'Man'
     },
     {
         id: 44,
         type: 'image',
         url: new URL('../assets/images/trad_23.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art', 'Men'],
+        categories: ['Traditional Art', 'Pencil Art', 'Men', 'Face'],
         title: 'Man'
     },
     {
         id: 45,
         type: 'image',
         url: new URL('../assets/images/trad_24.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art', 'Men'],
+        categories: ['Traditional Art', 'Pencil Art', 'Men', 'Face'],
         title: 'Man'
     },
     {
@@ -369,7 +369,7 @@ const photos = ref([
         id: 52,
         type: 'image',
         url: new URL('../assets/images/sculpture_1_digital.webp', import.meta.url).href,
-        categories: ['Digital Art', 'Women'],
+        categories: ['Digital Art', 'Women', 'Face'],
         title: 'Sculpture'
     },
     {

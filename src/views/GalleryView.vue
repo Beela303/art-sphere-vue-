@@ -190,13 +190,13 @@ const photos = ref([
         categories: ['Traditional Art', 'Pencil Art', 'Women'],
         title: 'Woman'
     },
-    {
+    /*{
         id: 27,
         type: 'image',
         url: new URL('../assets/images/trad_08.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'Women'],
         title: 'Woman'
-    },
+    },*/
     /*{
         id: 28,
         type: 'image',
@@ -225,7 +225,7 @@ const photos = ref([
         categories: ['Traditional Art', 'Pencil Art', 'Men'],
         title: 'Man sitting'
     },
-    {
+    /*{
         id: 32,
         type: 'image',
         url: new URL('../assets/images/trad_13.webp', import.meta.url).href,
@@ -245,7 +245,7 @@ const photos = ref([
         url: new URL('../assets/images/trad_15.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'Women'],
         title: 'Woman'
-    },
+    },*/
     {
         id: 35,
         type: 'image',
@@ -266,14 +266,14 @@ const photos = ref([
         url: new URL('../assets/images/trad_16.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'Objects'],
         title: 'Traditional art'
-    },*/
+    },
     {
         id: 38,
         type: 'image',
         url: new URL('../assets/images/trad_17.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'Women', 'Objects'],
         title: 'Traditional art'
-    },
+    },*/
     {
         id: 39,
         type: 'image',
@@ -295,13 +295,13 @@ const photos = ref([
         categories: ['Traditional Art', 'Pencil Art', 'Objects'],
         title: 'Apple'
     },
-    {
+    /*{
         id: 42,
         type: 'image',
         url: new URL('../assets/images/trad_21.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'Objects'],
         title: 'Apple'
-    },
+    },*/
     {
         id: 43,
         type: 'image',
@@ -309,13 +309,13 @@ const photos = ref([
         categories: ['Traditional Art', 'Pencil Art', 'Men', 'Face'],
         title: 'Man'
     },
-    {
+    /*{
         id: 44,
         type: 'image',
         url: new URL('../assets/images/trad_23.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'Men', 'Face'],
         title: 'Man'
-    },
+    },*/
     {
         id: 45,
         type: 'image',
@@ -323,13 +323,13 @@ const photos = ref([
         categories: ['Traditional Art', 'Pencil Art', 'Men', 'Face'],
         title: 'Man'
     },
-    {
+    /*{
         id: 46,
         type: 'image',
         url: new URL('../assets/images/trad_25.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'Fruits', 'Sketch'],
         title: 'Cherries (sketch)'
-    },
+    },*/
     {
         id: 47,
         type: 'image',

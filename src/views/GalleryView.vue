@@ -169,19 +169,19 @@ const photos = ref([
         categories: ['Digital Art', 'Fantasy', 'Multiple Versions', 'Women'],
         title: 'Lady in an illusion 2'
     },
-    {
+    /*{
         id: 24,
         type: 'image',
         url: new URL('../assets/images/trad_05.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'People', 'Women'],
         title: 'Gown'
-    },
+    },*/
     {
         id: 25,
         type: 'image',
         url: new URL('../assets/images/trad_06.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'Women'],
-        title: 'Woman'
+        title: 'Gown'
     },
     {
         id: 26,
@@ -254,20 +254,6 @@ const photos = ref([
         title: 'Camera on Flowers'
     },
     /*{
-        id: 36,
-        type: 'image',
-        url: new URL('../assets/images/trad_16.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art', 'Objects', 'Women'],
-        title: 'Traditional art'
-    },
-    {
-        id: 37,
-        type: 'image',
-        url: new URL('../assets/images/trad_16.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Pencil Art', 'Objects'],
-        title: 'Traditional art'
-    },
-    {
         id: 38,
         type: 'image',
         url: new URL('../assets/images/trad_17.webp', import.meta.url).href,
@@ -384,21 +370,21 @@ const photos = ref([
         type: 'image',
         url: new URL('../assets/images/The_guardians_portal_cropped_1.webp', import.meta.url).href,
         categories: ['Digital Art', 'Women', 'Flowers', 'Waters', 'Fantasy'],
-        title: "The Guardian's Portal cropped"
+        title: "The Guardian's Portal - cropped"
     },
     {
         id: 55,
         type: 'image',
         url: new URL('../assets/images/The_guardians_portal_cropped_2.webp', import.meta.url).href,
         categories: ['Digital Art', 'Women', 'Flowers', 'Waters', 'Fantasy'],
-        title: "The Guardian's Portal cropped"
+        title: "The Guardian's Portal - cropped"
     },
     {
         id: 55,
         type: 'image',
         url: new URL('../assets/images/The_guardians_portal_cropped_3.webp', import.meta.url).href,
         categories: ['Digital Art', 'Women', 'Flowers', 'Waters', 'Fantasy'],
-        title: "The Guardian's Portal cropped"
+        title: "The Guardian's Portal - cropped"
     },
     {
         id: 56,
@@ -623,6 +609,34 @@ const photos = ref([
         url: new URL('../assets/images/trad_85.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Pencil Art', 'Sketch'],
         title: "Sketches"
+    },
+    {
+        id: 36,
+        type: 'image',
+        url: new URL('../assets/images/purplish_bliss.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Women'],
+        title: 'Purplish bliss'
+    },
+    {
+        id: 37,
+        type: 'image',
+        url: new URL('../assets/images/purplish_bliss_cropped_1.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Women'],
+        title: 'Purplish bliss - (cropped)'
+    },
+    {
+        id: 88,
+        type: 'image',
+        url: new URL('../assets/images/purplish_bliss_cropped_2.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Women'],
+        title: 'Purplish bliss - (cropped)'
+    },
+    {
+        id: 89,
+        type: 'image',
+        url: new URL('../assets/images/purplish_bliss_cropped_3.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Women'],
+        title: 'Purplish bliss - (cropped)'
     },
 ]);
 

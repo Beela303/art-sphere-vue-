@@ -54,7 +54,7 @@
 
             <div id="footer">
                 <ul id="footer-socials">
-                    <li><a href="https://www.linkedin.com/in/nabilaabubakar" target="_blank" rel="noopener noreferrer"
+                    <li><a href="https://www.linkedin.com/in/beela303" target="_blank" rel="noopener noreferrer"
                             title="Linked-In"><i class="fa-brands fa-linkedin-in"></i></a></li>
                     <li><a href="https://www.instagram.com/beela303" target="_blank" rel="noopener noreferrer"
                             title="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
